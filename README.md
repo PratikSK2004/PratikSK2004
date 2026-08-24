@@ -1,7 +1,7 @@
-# Hi, I'm Pratik S K 👋
+Pratik S K 
 
 Final-Stack (MERN) 💻 + Cloud & ML ☁️
-Python 🐍 | AWS | Data Pipelines | Building scalable, high-performance apps
+| AWS | Data Pipelines | Building scalable, high-performance apps
 
 ---
 
@@ -10,9 +10,9 @@ Python 🐍 | AWS | Data Pipelines | Building scalable, high-performance apps
 ```js
 const pratik = {
   name        : "Pratik S K",
-  location    : "Bengaluru, Karnataka 🇮🇳",
+  location    : "Bengaluru, Karnataka",
   education   : "B.E. ISE @ NMIT (CGPA: 8.41) — Class of 2027",
-  focus       : ["Full Stack Dev", "Cloud Computing", "Machine Learning", "DSA"],
+  focus       : ["Full Stack Dev", "AWS", "Machine Learning", "DSA"],
   languages   : ["C", "Java", "Python"],
   currentlyOn : "ML pipeline for Cloud Resource Allocation + practicing DSA",
   achievement : "🏆 Top 50 Teams — Smart India Hackathon (Ayurvedic medicines on blockchain)",
@@ -33,7 +33,6 @@ const pratik = {
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
@@ -42,8 +41,7 @@ const pratik = {
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![LightGBM](https://img.shields.io/badge/LightGBM-2E8B57?style=for-the-badge&logo=lightgbm&logoColor=white)
 ![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
 
 ### 🧑‍💻 Languages & CS Core
 
@@ -59,8 +57,6 @@ const pratik = {
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
 ---
@@ -88,13 +84,6 @@ ML pipeline for predictive cloud resource allocation, trained on 1.5M rows of Go
 
 **Stack:** `Python` `LightGBM` `Random Forest` `Conformal Prediction`
 [GitHub](https://github.com/PratikSK2004)
-
----
-
-## 📊 GitHub Stats
-
-![Pratik's GitHub stats](https://github-readme-stats.vercel.app/api?username=PratikSK2004&show_icons=true&theme=merko&hide_border=true&bg_color=0d1a12&title_color=00C9A7&icon_color=00C9A7&text_color=c9d1d9)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=PratikSK2004&layout=compact&theme=merko&hide_border=true&bg_color=0d1a12&title_color=00C9A7&text_color=c9d1d9)
 
 ---
 
